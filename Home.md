@@ -10,8 +10,7 @@ To install, run the following commands:
     make install
 
 # Usage
-To start the program, use the following command in a shell client:
-    path/to/file/WordSmith
+To start the program, use the following command in a shell client: `path/to/file/WordSmith`
 
 # Futures
 * Omega framework integration.
