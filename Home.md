@@ -5,6 +5,7 @@ Wordsmith is a scrabble bot compatible with the Merknera game client for automat
 
 # Installation
 To install, run the following commands:
+    
     make
     make install
 
